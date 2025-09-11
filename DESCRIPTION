@@ -1,5 +1,5 @@
 Package: missing.data.in.ecology
-Title: Missing Data in ecology: Syntheses, clarifications, and considerations.
+Title: Missing Data in ecology: Syntheses, clarifications, and considerations
 Version: 0.0.1
 Authors@R: c(
     person(given = "Michael",
