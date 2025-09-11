@@ -1,6 +1,6 @@
 # missing.data.in.ecology
 
-### A Supplementary R Package to "Missing data in ecology: Some synthesis, clarifications, and recommendations"
+### A Supplementary R Package to "Missing Data in ecology: Syntheses, clarifications, and considerations."
 
 ##### Michael Dumelle<sup>1</sup>, Rob Trangucci<sup>2</sup>, Amanda M. Nahlik<sup>1</sup>, Anthony R. Olsen<sup>1</sup>, Kathryn M. Irvine<sup>3</sup>, Karen Blocksom<sup>1</sup>, Jay M. Ver Hoef<sup>4</sup>, Claudio Fuentes<sup>2</sup> 
 
@@ -13,7 +13,7 @@
 
 ### Abstract
 
-In ecology and related sciences, missing data are common and occur in a variety of different contexts. When missing data are not handled properly, subsequent statistical estimates tend to be biased, inefficient, and lack proper confidence interval coverage. Missing data are often grouped into three categories: Missing completely at random (MCAR), missing at random (MAR), and missing not at random (MNAR). We review each category and compare their benefits and drawbacks. We review several approaches to handling missing data including complete case analysis, imputation, inverse probability weighting, and data augmentation, among others. We clarify what types of variables should accompany imputation methods and how those variables are influenced by the analysis methods. Additionally, we discuss missing data that lack a formal basis for measurement and hence, are fundamentally different from MCAR, MAR, and MNAR missing data. Throughout, we motivate concepts and numeric examples using both simulated data and data from the United States Environmental Protection Agency's 2016 National Wetland Condition Assessment. We conclude by providing five explicit missing data recommendations for ecologists and other scientists to consider.
+In ecology and related sciences, missing data are common and occur in a variety of different contexts. When missing data are not handled properly, subsequent statistical estimates tend to be biased, inefficient, and lack proper confidence interval coverage. Missing data are often grouped into three categories: Missing completely at random (MCAR), missing at random (MAR), and missing not at random (MNAR). We review each category and compare their benefits and drawbacks. We review several approaches to handling missing data including complete case analysis, imputation, inverse probability weighting, and data augmentation, among others. We clarify what types of variables should accompany imputation methods and how those variables are influenced by the analysis methods. Additionally, we discuss missing data that lack a formal basis for measurement and hence, are fundamentally different from MCAR, MAR, and MNAR missing data. Throughout, we motivate concepts and numeric examples using both simulated data and data from the United States Environmental Protection Agency's 2016 National Wetland Condition Assessment. We conclude by providing five considerations for ecologists and other scientists handling missing data.
 
 ### Package Overview
 
