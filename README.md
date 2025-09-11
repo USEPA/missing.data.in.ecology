@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/1049227838.svg)](https://doi.org/10.5281/zenodo.17101243)
+
 # missing.data.in.ecology
 
 ### A Supplementary R Package to "Missing data in ecology: Syntheses, clarifications, and considerations."
